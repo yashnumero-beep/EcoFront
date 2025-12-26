@@ -1,0 +1,8 @@
+
+{
+  "name": "EcoBazaar",
+  "description": "Premium sustainability e-commerce platform with AI-driven carbon tracking, achievement gamification, and multi-role verification dashboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
